@@ -16,6 +16,8 @@ meant for articles, docs, and reference pages — not app-like sites.
 3. The page is fetched (http/https only, 2 MB cap), sanitized, and shown in a
    centered modal with a title bar and buttons.
 4. Links inside the page are tappable and push onto an in-page history stack.
+<img width="1860" height="2480" alt="Reader_BI’s Second Unbundling pdf_p1_2026-12-22_135122" src="https://github.com/user-attachments/assets/e005ee7f-b294-4e89-8e0b-f405a46fbc60" />
+
 
 ## Installation
 
